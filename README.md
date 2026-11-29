@@ -52,29 +52,29 @@ Find me as **razex** on GitHub and Discord (`xtd_ac`), and **WhySoNervyy** on co
   <img src="IMG_5610.png" alt="ForzaPartTool 3D viewer and part editor" width="100%">
 </p>
 <p align="center">
-  <img src="IMG_5611.jpg" alt="Ford Focus ST with a custom hood exhaust in game" width="49%">
-  <img src="IMG_5612.jpg" alt="Custom BMW M3 in the ForzaPartTool viewer" width="49%">
+  <img src="IMG_5611.jpeg" alt="Ford Focus ST with a custom hood exhaust in game" width="49%">
+  <img src="IMG_5612.jpeg" alt="Custom BMW M3 in the ForzaPartTool viewer" width="49%">
 </p>
 <p align="center">
-  <img src="IMG_5613.jpg" alt="Part editing on a Corvette in ForzaPartTool" width="49%">
+  <img src="IMG_5613.jpeg" alt="Part editing on a Corvette in ForzaPartTool" width="49%">
 </p>
 
 ### 🔁 FM4 Imported
 
 <p align="center">
-  <img src="IMG_5614.jpg" alt="Forza Imported logo" width="49%">
-  <img src="IMG_5615.jpg" alt="Imported E60 M5 from Forza Motorsport 4 in Forza Horizon co-op" width="49%">
+  <img src="IMG_5614.jpeg" alt="Forza Imported logo" width="49%">
+  <img src="IMG_5615.jpeg" alt="Imported E60 M5 from Forza Motorsport 4 in Forza Horizon co-op" width="49%">
 </p>
 
 ### 💡 FH2 Xbox One lighting on 360
 
 <p align="center">
-  <img src="IMG_5616.jpg" alt="Enhanced Lighting logo" width="49%">
-  <img src="IMG_5617.jpg" alt="Viper at night with the new headlight lighting" width="49%">
+  <img src="IMG_5616.jpeg" alt="Enhanced Lighting logo" width="49%">
+  <img src="IMG_5617.jpeg" alt="Viper at night with the new headlight lighting" width="49%">
 </p>
 <p align="center">
-  <img src="IMG_5618.jpg" alt="Horizon festival entrance at night" width="49%">
-  <img src="IMG_5619.jpg" alt="Sunlit valley with the new lighting" width="49%">
+  <img src="IMG_5618.jpeg" alt="Horizon festival entrance at night" width="49%">
+  <img src="IMG_5619.jpeg" alt="Sunlit valley with the new lighting" width="49%">
 </p>
 
 ## 💬 Community
