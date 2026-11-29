@@ -49,32 +49,32 @@ Find me as **razex** on GitHub and Discord (`xtd_ac`), and **WhySoNervyy** on co
 ### 🚗 ForzaPartTool
 
 <p align="center">
-  <img src="fpt-ui.png" alt="ForzaPartTool 3D viewer and part editor" width="100%">
+  <img src="IMG_5610.png" alt="ForzaPartTool 3D viewer and part editor" width="100%">
 </p>
 <p align="center">
-  <img src="fpt-focus-hood-exhaust.jpg" alt="Ford Focus ST with a custom hood exhaust in game" width="49%">
-  <img src="fpt-m3.jpg" alt="Custom BMW M3 in the ForzaPartTool viewer" width="49%">
+  <img src="IMG_5611.jpg" alt="Ford Focus ST with a custom hood exhaust in game" width="49%">
+  <img src="IMG_5612.jpg" alt="Custom BMW M3 in the ForzaPartTool viewer" width="49%">
 </p>
 <p align="center">
-  <img src="fpt-corvette.jpg" alt="Part editing on a Corvette in ForzaPartTool" width="49%">
+  <img src="IMG_5613.jpg" alt="Part editing on a Corvette in ForzaPartTool" width="49%">
 </p>
 
 ### 🔁 FM4 Imported
 
 <p align="center">
-  <img src="fm4-imported-logo.jpg" alt="Forza Imported logo" width="49%">
-  <img src="fm4-imported-e60-m5.jpg" alt="Imported E60 M5 from Forza Motorsport 4 in Forza Horizon co-op" width="49%">
+  <img src="IMG_5614.jpg" alt="Forza Imported logo" width="49%">
+  <img src="IMG_5615.jpg" alt="Imported E60 M5 from Forza Motorsport 4 in Forza Horizon co-op" width="49%">
 </p>
 
 ### 💡 FH2 Xbox One lighting on 360
 
 <p align="center">
-  <img src="lighting-logo.jpg" alt="Enhanced Lighting logo" width="49%">
-  <img src="lighting-viper-night.jpg" alt="Viper at night with the new headlight lighting" width="49%">
+  <img src="IMG_5616.jpg" alt="Enhanced Lighting logo" width="49%">
+  <img src="IMG_5617.jpg" alt="Viper at night with the new headlight lighting" width="49%">
 </p>
 <p align="center">
-  <img src="lighting-horizon-night.jpg" alt="Horizon festival entrance at night" width="49%">
-  <img src="lighting-valley-sun.jpg" alt="Sunlit valley with the new lighting" width="49%">
+  <img src="IMG_5618.jpg" alt="Horizon festival entrance at night" width="49%">
+  <img src="IMG_5619.jpg" alt="Sunlit valley with the new lighting" width="49%">
 </p>
 
 ## 💬 Community
